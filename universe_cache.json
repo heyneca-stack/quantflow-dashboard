@@ -1,5 +1,5 @@
 {
-  "fetched_at": 1796520381.0099595,
+  "fetched_at": 1796622955.872423,
   "sp500": [
     {
       "symbol": "MMM",
@@ -28,10 +28,6 @@
     {
       "symbol": "AMD",
       "sector_raw": "Information Technology"
-    },
-    {
-      "symbol": "AES",
-      "sector_raw": "Utilities"
     },
     {
       "symbol": "AFL",
@@ -248,10 +244,6 @@
     {
       "symbol": "BBY",
       "sector_raw": "Consumer Discretionary"
-    },
-    {
-      "symbol": "TECH",
-      "sector_raw": "Health Care"
     },
     {
       "symbol": "BIIB",
@@ -1578,6 +1570,10 @@
       "sector_raw": "Financials"
     },
     {
+      "symbol": "RKT",
+      "sector_raw": "Financials"
+    },
+    {
       "symbol": "ROK",
       "sector_raw": "Industrials"
     },
@@ -1632,6 +1628,10 @@
     {
       "symbol": "NOW",
       "sector_raw": "Information Technology"
+    },
+    {
+      "symbol": "SN",
+      "sector_raw": "Consumer Discretionary"
     },
     {
       "symbol": "SHW",
@@ -2015,5 +2015,5 @@
     }
   ],
   "nasdaq100": [],
-  "dow": null
+  "dow": []
 }
