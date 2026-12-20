@@ -1,6 +1,41 @@
 {
   "Politik/Makro": [
     {
+      "ticker": "^IXIC",
+      "title": "Democrats Officially Retake the House and Senate 2 Weeks From Today -- but There's an Even Bigger Winner in 2027",
+      "link": "https://finance.yahoo.com/economy/policy/articles/democrats-officially-retake-house-senate-092302457.html",
+      "publisher": "Motley Fool",
+      "ts": 1797758582.0
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Democrats Take Control of Congress on Jan. 3. History Says Stocks Have Done This After Every Midterm Since 1950 — With 1 Catch.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/democrats-control-congress-jan-3-083801031.html",
+      "publisher": "Motley Fool",
+      "ts": 1797755881.0
+    },
+    {
+      "ticker": "BAC",
+      "title": "U.S. Senate confirms Trump’s CFPB pick as major workforce cuts loom",
+      "link": "https://finance.yahoo.com/economy/policy/articles/u-senate-confirms-trump-cfpb-073153341.html",
+      "publisher": "Investing.com",
+      "ts": 1797751913.0
+    },
+    {
+      "ticker": "NVDA",
+      "title": "AI Boom Faces New Threats As Apollo’s Torsten Slok Warns Wall Street Is Too Optimistic About 2027",
+      "link": "https://finance.yahoo.com/economy/policy/articles/ai-boom-faces-threats-apollo-070326907.html",
+      "publisher": "Stocktwits",
+      "ts": 1797750206.0
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Nvidia's Jensen Huang Is '90%' Safe As CEO After Congressional Testimony, Says Dan Ives, But Warns 'Knives Will Be Sharper'",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidias-jensen-huang-90-safe-060548618.html",
+      "publisher": "Stocktwits",
+      "ts": 1797746748.0
+    },
+    {
       "ticker": "AVGO",
       "title": "Broadcom CEO sends a strong warning to Nvidia investors",
       "link": "https://finance.yahoo.com/technology/ai/articles/broadcom-ceo-sends-strong-warning-020300728.html",
@@ -104,44 +139,37 @@
       "link": "https://finance.yahoo.com/technology/ai/articles/warren-buffett-compared-ai-atom-112002658.html",
       "publisher": "Motley Fool",
       "ts": 1797679202.0
-    },
-    {
-      "ticker": "DOW",
-      "title": "China extends rubber anti-dumping duties on U.S., EU and South Korea",
-      "link": "https://finance.yahoo.com/economy/policy/articles/china-extends-rubber-anti-dumping-101913336.html",
-      "publisher": "Investing.com",
-      "ts": 1797675553.0
-    },
-    {
-      "ticker": "BRK-B",
-      "title": "Charlie Munger Said ‘The Mungers Are Different’ When Warren Buffett Chose an Index Fund for His Wife. Here’s Which Rule Fits a 71-Year-Old Husband With $600,000 in One Stock",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/charlie-munger-said-mungers-different-101200967.html",
-      "publisher": "24/7 Wall St.",
-      "ts": 1797675120.0
-    },
-    {
-      "ticker": "NVDA",
-      "title": "The 2 Biggest Threats to President Donald Trump's Economy and the AI-Driven Bull Market in 2027 Are, Ironically, Trump and AI",
-      "link": "https://finance.yahoo.com/economy/policy/articles/2-biggest-threats-president-donald-092401354.html",
-      "publisher": "Motley Fool",
-      "ts": 1797672241.0
-    },
-    {
-      "ticker": "MU",
-      "title": "MU, SNDK, Other Memory Stocks Under Pressure? Dan Ives Warns Memory Names Face ‘Guilty Until Proven Innocent’ Test",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/mu-sndk-other-memory-stocks-075117099.html",
-      "publisher": "Stocktwits",
-      "ts": 1797666677.0
-    },
-    {
-      "ticker": "MU",
-      "title": "What Warren Buffett Would Say About the Micron Earnings Sell-Off (Hint: It's Bullish)",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-micron-earnings-sell-065002715.html",
-      "publisher": "Motley Fool",
-      "ts": 1797663002.0
     }
   ],
   "Wirtschaft": [
+    {
+      "ticker": "MSFT",
+      "title": "Pinterest Just Gained 12% in a Month on Takeover Talk: Take Profits, or Buy More?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/pinterest-just-gained-12-month-092152204.html",
+      "publisher": "TIKR",
+      "ts": 1797758512.0
+    },
+    {
+      "ticker": "^GSPC",
+      "title": "Stop Expecting an Average Year From the S&P 500",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/stop-expecting-average-p-500-090002124.html",
+      "publisher": "Motley Fool",
+      "ts": 1797757202.0
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Prediction: Where SpaceX Stock Goes After the Tesla Merger Decision",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/prediction-where-spacex-stock-goes-055002016.html",
+      "publisher": "Motley Fool",
+      "ts": 1797745802.0
+    },
+    {
+      "ticker": "^IXIC",
+      "title": "Is LIS Technologies (LIS) Fully Priced On Its IPO And Nasdaq Composite Addition?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/lis-technologies-lis-fully-priced-051504594.html",
+      "publisher": "Simply Wall St.",
+      "ts": 1797743704.0
+    },
     {
       "ticker": "^GSPC",
       "title": "Why Is Roivant Sciences (ROIV) Joining The S&P 500 Such A Big Deal?",
@@ -253,37 +281,30 @@
       "link": "https://finance.yahoo.com/markets/stocks/articles/nand-over-earned-overflow-dram-152048920.html",
       "publisher": "TIKR",
       "ts": 1797693648.0
-    },
-    {
-      "ticker": "CMG",
-      "title": "AI Kitchen Rollout Could Be A Game Changer For Chipotle Stock",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/ai-kitchen-rollout-could-game-150941488.html",
-      "publisher": "Simply Wall St.",
-      "ts": 1797692981.0
-    },
-    {
-      "ticker": "MU",
-      "title": "Micron's blowout earnings show why memory prices hold the key to its crashing stock: Chart of the Day",
-      "link": "https://finance.yahoo.com/markets/article/microns-blowout-earnings-show-why-memory-prices-hold-the-key-to-its-crashing-stock-chart-of-the-day-140000095.html",
-      "publisher": "Yahoo Finance",
-      "ts": 1797688800.0
-    },
-    {
-      "ticker": "GOOGL",
-      "title": "Tesla Earns 9X Waymo’s Profit Per Ride, Says Wells Fargo. Alphabet Has a Robotaxi Problem",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-earns-9x-waymo-profit-135051392.html",
-      "publisher": "TIKR",
-      "ts": 1797688251.0
-    },
-    {
-      "ticker": "ACN",
-      "title": "Accenture Stock Slides After Earnings, But Cash Flow Remains a Bright Spot",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/accenture-stock-slides-earnings-cash-133500836.html",
-      "publisher": "MarketBeat",
-      "ts": 1797687300.0
     }
   ],
   "Technologie": [
+    {
+      "ticker": "AAPL",
+      "title": "5 big analyst AI moves: Anthropic named top pick, Microsoft seen as a dip buy",
+      "link": "https://finance.yahoo.com/technology/ai/articles/5-big-analyst-ai-moves-093010923.html",
+      "publisher": "Investing.com",
+      "ts": 1797759010.0
+    },
+    {
+      "ticker": "AMD",
+      "title": "Nvidia, AMD, Arm Are Betting Big On This $200 Billion AI Chip Opportunity, Says Beth Kindig: ‘Wall Street Is Panicking’",
+      "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-amd-arm-betting-big-081603999.html",
+      "publisher": "Stocktwits",
+      "ts": 1797754563.0
+    },
+    {
+      "ticker": "C",
+      "title": "3 Bank Stocks Facing Rising Cybersecurity Costs Investors Should Watch",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/3-bank-stocks-facing-rising-061305308.html",
+      "publisher": "Simply Wall St.",
+      "ts": 1797747185.0
+    },
     {
       "ticker": "NVDA",
       "title": "QQQ Is the Growth Fund Everyone Knows. Fidelity’s Blue Chip Growth ETF Has Averaged About 17.4% a Year Since 2020",
@@ -402,169 +423,148 @@
       "link": "https://finance.yahoo.com/technology/ai/articles/blackrock-blk-ai-lending-risk-190636445.html",
       "publisher": "Simply Wall St.",
       "ts": 1797707196.0
-    },
-    {
-      "ticker": "META",
-      "title": "Meta’s new AI video tool sends a signal to Meta stock investors",
-      "link": "https://finance.yahoo.com/technology/ai/articles/meta-ai-video-tool-sends-173300893.html",
-      "publisher": "TheStreet",
-      "ts": 1797701580.0
-    },
-    {
-      "ticker": "AMAT",
-      "title": "3 AI Chip Equipment Stocks To Watch As Big Tech Keeps Spending",
-      "link": "https://finance.yahoo.com/technology/ai/articles/3-ai-chip-equipment-stocks-160952804.html",
-      "publisher": "Simply Wall St.",
-      "ts": 1797696592.0
-    },
-    {
-      "ticker": "META",
-      "title": "What Does Meta (META) Face From A New UK WhatsApp AI Probe?",
-      "link": "https://finance.yahoo.com/technology/ai/articles/does-meta-meta-face-uk-160758793.html",
-      "publisher": "Simply Wall St.",
-      "ts": 1797696478.0
     }
   ],
   "Sonstiges": [
     {
-      "ticker": "NVDA",
-      "title": "Nvidia Stock Is at $141. Can It Get Back to $240 in 2027?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-141-back-240-025001601.html",
+      "ticker": "KO",
+      "title": "3 Dividend Stocks to Buy in December and Hold Forever",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/3-dividend-stocks-buy-december-092601152.html",
       "publisher": "Motley Fool",
-      "ts": 1797735001.0
+      "ts": 1797758761.0
     },
     {
-      "ticker": "NVDA",
-      "title": "Wells Fargo resets Nvidia stock price target",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-resets-nvidia-stock-024700368.html",
-      "publisher": "TheStreet",
-      "ts": 1797734820.0
-    },
-    {
-      "ticker": "BA",
-      "title": "Is Boeing (BA) Cheap After The New 777X Engine Setback?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/boeing-ba-cheap-777x-engine-020738038.html",
-      "publisher": "Simply Wall St.",
-      "ts": 1797732458.0
-    },
-    {
-      "ticker": "NVDA",
-      "title": "My Top 5 ETFs for 2027, Ranked. This Year's Biggest Winner Comes in Last.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/top-5-etfs-2027-ranked-020302827.html",
+      "ticker": "GOOGL",
+      "title": "YouTube Is Alphabet's Most Overlooked Business",
+      "link": "https://finance.yahoo.com/media-advertising/articles/youtube-alphabets-most-overlooked-business-092002309.html",
       "publisher": "Motley Fool",
-      "ts": 1797732182.0
+      "ts": 1797758402.0
+    },
+    {
+      "ticker": "BKR",
+      "title": "Expro Group Bets $3.5 Billion on Baker Hughes Subsea Businesses",
+      "link": "https://finance.yahoo.com/energy/articles/expro-group-bets-3-5-091207899.html",
+      "publisher": "MarketBeat",
+      "ts": 1797757927.0
     },
     {
       "ticker": "NVDA",
-      "title": "Trump admin’s clumsy Nvidia moves are more crony than capitalism — and have crippled its stock price",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/trump-admin-clumsy-nvidia-moves-013917704.html",
-      "publisher": "NY Post",
-      "ts": 1797730757.0
+      "title": "Here's the Nvidia Stock Price I Expect When 2031 Ends",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/heres-nvidia-stock-price-expect-090501861.html",
+      "publisher": "Motley Fool",
+      "ts": 1797757501.0
     },
     {
-      "ticker": "NVDA",
-      "title": "‘I Was Blind’: Jim Cramer Remembers a Dinner Incident With Nvidia CEO Jensen Huang and Advice to ‘Distance Yourself’",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/blind-jim-cramer-remembers-dinner-013004598.html",
-      "publisher": "Benzinga",
-      "ts": 1797730204.0
-    },
-    {
-      "ticker": "AMZN",
-      "title": "Amazon Could Be the Catalyst Vistra Stock Needs",
-      "link": "https://finance.yahoo.com/energy/articles/amazon-could-catalyst-vistra-stock-011626358.html",
-      "publisher": "24/7 Wall St.",
-      "ts": 1797729386.0
-    },
-    {
-      "ticker": "BAC",
-      "title": "Bank of America rethinks Anthropic stock ahead of 2027",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/bank-america-rethinks-anthropic-stock-010300549.html",
-      "publisher": "TheStreet",
-      "ts": 1797728580.0
+      "ticker": "ADBE",
+      "title": "2 No-Brainer E-Commerce Stocks to Buy Hand Over Fist Before 2027",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/2-no-brainer-e-commerce-090002778.html",
+      "publisher": "Motley Fool",
+      "ts": 1797757202.0
     },
     {
       "ticker": "^GSPC",
-      "title": "CNBC's Jim Cramer Has 1 Ultimate Rule for Buying Beaten-Down Stocks in a Down Market",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/cnbcs-jim-cramer-1-ultimate-005901852.html",
-      "publisher": "Motley Fool",
-      "ts": 1797728341.0
+      "title": "Tom Lee Spots A Bullish Signal After Brutal Stock Rout, Asks ‘You Sure It Makes Sense To Be Bearish?’",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/tom-lee-spots-bullish-signal-085048965.html",
+      "publisher": "Stocktwits",
+      "ts": 1797756648.0
     },
     {
-      "ticker": "AMAT",
-      "title": "Micron Trimmed Its First-Half Capex to $24 Billion From $25 Billion. Holding Back Supply Protects Its Pricing",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/micron-trimmed-first-half-capex-005019537.html",
-      "publisher": "TIKR",
-      "ts": 1797727819.0
+      "ticker": "C",
+      "title": "Citi weighs Bitcoin’s four-year cycle: Historical pattern or predictive tool?",
+      "link": "https://finance.yahoo.com/markets/crypto/articles/citi-weighs-bitcoin-four-cycle-080750705.html",
+      "publisher": "Investing.com",
+      "ts": 1797754070.0
     },
     {
-      "ticker": "LNT",
-      "title": "How Many Shares of Alliant Energy, Dominion or Portland General Electric Pay $1,000 a Month in Dividends?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/many-shares-alliant-energy-dominion-005015244.html",
-      "publisher": "TIKR",
-      "ts": 1797727815.0
+      "ticker": "DASH",
+      "title": "3 U.S. Service Stocks Where Labor Costs Could Reshape Margins",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/3-u-stocks-where-labor-071518412.html",
+      "publisher": "Simply Wall St.",
+      "ts": 1797750918.0
     },
     {
       "ticker": "^GSPC",
-      "title": "Why Pasqal Holding Stock Soared 54.1% This Week",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/why-pasqal-holding-stock-soared-004105919.html",
+      "title": "IBM Stock Is Up About 21% in a Month. Here's My Take on It Now.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/ibm-stock-21-month-heres-065802771.html",
       "publisher": "Motley Fool",
-      "ts": 1797727265.0
-    },
-    {
-      "ticker": "BA",
-      "title": "Down 81%, Is Archer Aviation Stock a Buy for 2027?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/down-81-archer-aviation-stock-003902652.html",
-      "publisher": "Motley Fool",
-      "ts": 1797727142.0
-    },
-    {
-      "ticker": "BRK-B",
-      "title": "Gold More Than Tripled Since January 2016. $10,000 in Franco-Nevada, a Gold Company That Never Digs a Mine, Grew to About $60,000",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/gold-more-tripled-since-january-001300759.html",
-      "publisher": "24/7 Wall St.",
-      "ts": 1797725580.0
-    },
-    {
-      "ticker": "MU",
-      "title": "Why Is Micron Technology (MU) Spending $25 Billion On U.S. HBM Packaging?",
-      "link": "https://finance.yahoo.com/technology/articles/why-micron-technology-mu-spending-001112451.html",
-      "publisher": "Simply Wall St.",
-      "ts": 1797725472.0
-    },
-    {
-      "ticker": "MU",
-      "title": "Wolfspeed (WOLF) Just Delivered a Jaw-Dropping 70% Gain",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/wolfspeed-wolf-just-delivered-jaw-234545957.html",
-      "publisher": "Insider Monkey",
-      "ts": 1797723945.0
+      "ts": 1797749882.0
     },
     {
       "ticker": "MSFT",
-      "title": "IREN Is Down 80% From Its June High. What Will It Take to Get Back to $70?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/iren-down-80-june-high-233618682.html",
-      "publisher": "TIKR",
-      "ts": 1797723378.0
+      "title": "Microsoft and National Grid at odds over UK data centre rules",
+      "link": "https://finance.yahoo.com/news/microsoft-national-grid-odds-over-063000940.html",
+      "publisher": "The Telegraph",
+      "ts": 1797748200.0
     },
     {
-      "ticker": "MU",
-      "title": "“There Wasn’t a Big Beat and Raise” at Micron. Its Price-Capped Contracts Mean Fewer Blowouts Ahead",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/wasn-t-big-beat-raise-232103599.html",
-      "publisher": "TIKR",
-      "ts": 1797722463.0
+      "ticker": "^GSPC",
+      "title": "Gold And Stocks Steal Bitcoin’s Thunder In A Five-Year Performance Showdown: BTC Back Where It Started",
+      "link": "https://finance.yahoo.com/markets/crypto/articles/gold-stocks-steal-bitcoin-thunder-052218758.html",
+      "publisher": "Stocktwits",
+      "ts": 1797744138.0
     },
     {
-      "ticker": "CPT",
-      "title": "3 REIT Stocks for Higher Rental Demand as Homeownership Gets Harder",
-      "link": "https://finance.yahoo.com/real-estate/articles/3-reit-stocks-higher-rental-230727959.html",
-      "publisher": "Simply Wall St.",
-      "ts": 1797721647.0
-    },
-    {
-      "ticker": "AXP",
-      "title": "Here's What $5,000 in American Express Stock Could Grow Into in 10 Years",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/heres-5-000-american-express-224302768.html",
+      "ticker": "NVDA",
+      "title": "The 5 Biggest Risks Nvidia Faces Over the Next 5 Years",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/5-biggest-risks-nvidia-faces-052002233.html",
       "publisher": "Motley Fool",
-      "ts": 1797720182.0
+      "ts": 1797744002.0
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Should You Buy Nvidia Stock Before Jensen Huang's Next Keynote? Here's the Price Where I'd Load Up.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/buy-nvidia-stock-jensen-huangs-052002450.html",
+      "publisher": "Motley Fool",
+      "ts": 1797744002.0
+    },
+    {
+      "ticker": "AMZN",
+      "title": "Vistra (VST) Tied To Plan For 12 Reactors And 20 Year Power Deal",
+      "link": "https://finance.yahoo.com/energy/articles/vistra-vst-tied-plan-12-051437498.html",
+      "publisher": "Simply Wall St.",
+      "ts": 1797743677.0
+    },
+    {
+      "ticker": "BAC",
+      "title": "As 2027 housing freezes, Bank of America sees one real estate boom",
+      "link": "https://finance.yahoo.com/real-estate/articles/2027-housing-freezes-bank-america-050300398.html",
+      "publisher": "TheStreet",
+      "ts": 1797742980.0
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Gene Munster Is Now 'Cautiously Optimistic' About Google After Move to Restrict Muse and Grok",
+      "link": "https://finance.yahoo.com/technology/ai/articles/gene-munster-now-cautiously-optimistic-043005569.html",
+      "publisher": "Benzinga",
+      "ts": 1797741005.0
+    },
+    {
+      "ticker": "META",
+      "title": "Meta Power Deal Might Change The Case For Investing In Vistra (VST)",
+      "link": "https://finance.yahoo.com/energy/articles/meta-power-deal-might-change-041241881.html",
+      "publisher": "Simply Wall St.",
+      "ts": 1797739961.0
+    },
+    {
+      "ticker": "BR",
+      "title": "Broadridge Financial Solutions (BR) Expands Onchain Proxy Voting And 24 7 Settlement",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/broadridge-financial-solutions-br-expands-041211398.html",
+      "publisher": "Simply Wall St.",
+      "ts": 1797739931.0
+    },
+    {
+      "ticker": "RKLB",
+      "title": "SpaceX is rewriting the rules of the space industry. Which stocks could benefit?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/spacex-rewriting-rules-space-industry-034431172.html",
+      "publisher": "Investing.com",
+      "ts": 1797738271.0
+    },
+    {
+      "ticker": "MSFT",
+      "title": "Microsoft has a $33 billion business investors may overlook",
+      "link": "https://finance.yahoo.com/technology/ai/articles/microsoft-33-billion-business-investors-033300692.html",
+      "publisher": "TheStreet",
+      "ts": 1797737580.0
     }
   ]
 }
