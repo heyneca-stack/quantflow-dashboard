@@ -1,5 +1,5 @@
 {
-  "fetched_at": 1797953460.2832139,
+  "fetched_at": 1798059685.2077348,
   "sp500": [
     {
       "symbol": "MMM",
@@ -52,10 +52,6 @@
     {
       "symbol": "ALB",
       "sector_raw": "Materials"
-    },
-    {
-      "symbol": "ARE",
-      "sector_raw": "Real Estate"
     },
     {
       "symbol": "ALGN",
@@ -388,6 +384,10 @@
     {
       "symbol": "CHTR",
       "sector_raw": "Communication Services"
+    },
+    {
+      "symbol": "LNG",
+      "sector_raw": "Energy"
     },
     {
       "symbol": "CVX",
@@ -1282,10 +1282,6 @@
       "sector_raw": "Financials"
     },
     {
-      "symbol": "MOS",
-      "sector_raw": "Materials"
-    },
-    {
       "symbol": "MSI",
       "sector_raw": "Information Technology"
     },
@@ -1576,6 +1572,10 @@
     {
       "symbol": "ROK",
       "sector_raw": "Industrials"
+    },
+    {
+      "symbol": "ROIV",
+      "sector_raw": "Health Care"
     },
     {
       "symbol": "ROL",
@@ -2015,5 +2015,5 @@
     }
   ],
   "nasdaq100": [],
-  "dow": []
+  "dow": null
 }
