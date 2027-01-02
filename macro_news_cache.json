@@ -2,6 +2,34 @@
   "Politik/Makro": [
     {
       "ticker": "BRK-B",
+      "title": "In 1967, Carol Loomis Rolled Her Eyes When Her Husband Said He’d Met the Smartest Investor in the Country. They Bought Berkshire Anyway. Warren Buffett’s Will Left Her No Cash, and One Share Is Now Worth $879,500",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/1967-carol-loomis-rolled-her-024700344.html",
+      "publisher": "24/7 Wall St.",
+      "ts": 1798858020.0
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Inflation Is Running Hot. 3 Ways Retirees Can Protect Their Income in 2027.",
+      "link": "https://finance.yahoo.com/economy/articles/inflation-running-hot-3-ways-002802998.html",
+      "publisher": "Motley Fool",
+      "ts": 1798849682.0
+    },
+    {
+      "ticker": "BRK-B",
+      "title": "Warren Buffett Said You Should Be Ready for the Stock Market to Cut Any Stock You Own in Half. History Says He Was Right.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-said-ready-stock-223801265.html",
+      "publisher": "Motley Fool",
+      "ts": 1798843081.0
+    },
+    {
+      "ticker": "MSFT",
+      "title": "Steve Ballmer Was 24 in 1980 When He Told His Parents He Was Leaving Stanford for a Software Company. His Father Asked What Software Was. His Microsoft Stake Is Now Worth About $150 Billion",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/steve-ballmer-24-1980-told-222300333.html",
+      "publisher": "24/7 Wall St.",
+      "ts": 1798842180.0
+    },
+    {
+      "ticker": "BRK-B",
       "title": "What Warren Buffett's Investing Philosophy Can Teach Stock Buyers in 2027",
       "link": "https://finance.yahoo.com/markets/stocks/articles/warren-buffetts-investing-philosophy-teach-213501928.html",
       "publisher": "Motley Fool",
@@ -111,34 +139,6 @@
       "link": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-100-just-dumped-coreweave-133702352.html",
       "publisher": "24/7 Wall St.",
       "ts": 1798810622.0
-    },
-    {
-      "ticker": "APO",
-      "title": "Wall Street Bosses Wring $3.2 Billion Payday from Talent Wars",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-bosses-wring-3-120000755.html",
-      "publisher": "Bloomberg",
-      "ts": 1798804800.0
-    },
-    {
-      "ticker": "BRK-B",
-      "title": "Warren Buffett Wrote in 2013, \"The Risks of Being Out of the Game Are Huge.\" $10,000 Put Into Berkshire That Day Is Worth About $57,000.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-wrote-2013-risks-115602156.html",
-      "publisher": "Motley Fool",
-      "ts": 1798804562.0
-    },
-    {
-      "ticker": "AMD",
-      "title": "Latest News In AI Chips - Geopolitical Factors Impact AI Chip Stocks",
-      "link": "https://finance.yahoo.com/technology/ai/articles/latest-news-ai-chips-geopolitical-113718696.html",
-      "publisher": "Simply Wall St.",
-      "ts": 1798803438.0
-    },
-    {
-      "ticker": "META",
-      "title": "Jim Cramer Warns That Passive Investing Can Punish Great Companies for Problems They Don’t Have",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-warns-passive-investing-111733174.html",
-      "publisher": "24/7 Wall St.",
-      "ts": 1798802253.0
     }
   ],
   "Wirtschaft": [
@@ -183,6 +183,13 @@
       "link": "https://finance.yahoo.com/markets/stocks/articles/moderna-easily-best-p-500-170614114.html",
       "publisher": "Investing.com",
       "ts": 1798823174.0
+    },
+    {
+      "ticker": "CHTR",
+      "title": "Charter Communications' Quarterly Earnings Preview: What You Need to Know",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/charter-communications-quarterly-earnings-preview-163622279.html",
+      "publisher": "Barchart",
+      "ts": 1798821382.0
     },
     {
       "ticker": "AON",
@@ -274,16 +281,37 @@
       "link": "https://finance.yahoo.com/markets/stocks/articles/bristol-myers-squibb-bmy-still-020824389.html",
       "publisher": "Simply Wall St.",
       "ts": 1798769304.0
-    },
-    {
-      "ticker": "NVDA",
-      "title": "This Is the Biggest Lesson for Investors After a Month of Stock Market Volatility",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/biggest-lesson-investors-month-stock-005002417.html",
-      "publisher": "Motley Fool",
-      "ts": 1798764602.0
     }
   ],
   "Technologie": [
+    {
+      "ticker": "CEG",
+      "title": "3 U.S. Utility Stocks With AI Data Center Power Demand Exposure",
+      "link": "https://finance.yahoo.com/energy/articles/3-u-utility-stocks-ai-011201850.html",
+      "publisher": "Simply Wall St.",
+      "ts": 1798852321.0
+    },
+    {
+      "ticker": "DELL",
+      "title": "Will AI Server Demand Change Dell Stock Narrative",
+      "link": "https://finance.yahoo.com/technology/ai/articles/ai-server-demand-change-dell-011100510.html",
+      "publisher": "Simply Wall St.",
+      "ts": 1798852260.0
+    },
+    {
+      "ticker": "SMSN.L",
+      "title": "Samsung takes aim at a $2,913 problem facing American families",
+      "link": "https://finance.yahoo.com/technology/articles/samsung-takes-aim-2-913-233300576.html",
+      "publisher": "TheStreet",
+      "ts": 1798846380.0
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Hochul gives OpenAI, Google and Musk’s SpaceX 72 hours to report AI disasters—but most of the law’s triggers require the damage to be done first",
+      "link": "https://finance.yahoo.com/technology/ai/articles/hochul-gives-openai-google-musk-223700172.html",
+      "publisher": "Fortune",
+      "ts": 1798843020.0
+    },
     {
       "ticker": "META",
       "title": "Opinion: “Meta Could Benefit From an AI Bust,” per Dan Niles. Here Are His Other 2027 Picks",
@@ -376,6 +404,13 @@
       "ts": 1798818317.0
     },
     {
+      "ticker": "D",
+      "title": "‘I’m just scared’: A Virginia family’s power payment is up $91 a month as data centers strain the grid",
+      "link": "https://finance.yahoo.com/energy/articles/m-just-scared-virginia-family-153800141.html",
+      "publisher": "Fortune",
+      "ts": 1798817880.0
+    },
+    {
       "ticker": "META",
       "title": "Schumer Calls AI Guardrails “a Top Priority” for the New Democratic Majority. That’s a Big Risk for Alphabet and Meta",
       "link": "https://finance.yahoo.com/technology/ai/articles/schumer-calls-ai-guardrails-top-153644873.html",
@@ -388,183 +423,148 @@
       "link": "https://finance.yahoo.com/markets/stocks/articles/intel-ceo-admitted-cutting-edge-153554242.html",
       "publisher": "24/7 Wall St.",
       "ts": 1798817754.0
-    },
-    {
-      "ticker": "COHR",
-      "title": "Coherent Is Betting $601 Million on a Chinese Supplier for Its AI Lasers",
-      "link": "https://finance.yahoo.com/technology/ai/articles/coherent-betting-601-million-chinese-151843854.html",
-      "publisher": "24/7 Wall St.",
-      "ts": 1798816723.0
-    },
-    {
-      "ticker": "BE",
-      "title": "Bloom Energy Soared 137% in 2026 as AI Data Centers Lined Up for Its Fuel Cells. Can BE Stock Hit $250 in 2027?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-soared-137-2026-150718882.html",
-      "publisher": "24/7 Wall St.",
-      "ts": 1798816038.0
-    },
-    {
-      "ticker": "MU",
-      "title": "The “Memory Chip Oligopoly” Was 2026’s Biggest Winner, per Chamath Palihapitiya. Can Micron Keep It?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/memory-chip-oligopoly-2026-biggest-150632642.html",
-      "publisher": "TIKR",
-      "ts": 1798815992.0
-    },
-    {
-      "ticker": "TSM",
-      "title": "Cathie Wood’s ARK Kept Adding Taiwan Semiconductor Shares in Late 2026. TSM Stock Jumped 13% for the Year, Then Slid 7% in December",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-kept-adding-150525236.html",
-      "publisher": "24/7 Wall St.",
-      "ts": 1798815925.0
-    },
-    {
-      "ticker": "ADI",
-      "title": "ON Semiconductor Could Be an Interesting Contrarian Semiconductor Bet",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/semiconductor-could-interesting-contrarian-semiconductor-150430923.html",
-      "publisher": "24/7 Wall St.",
-      "ts": 1798815870.0
     }
   ],
   "Sonstiges": [
+    {
+      "ticker": "NVDA",
+      "title": "Vanguard's Growth ETF Finished 2026 Within a Penny of Where It Started. Here's Why I Think That's Good News for Buyers.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/vanguards-growth-etf-finished-2026-043202792.html",
+      "publisher": "Motley Fool",
+      "ts": 1798864322.0
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Nvidia Is Down 28% for 2026. Here's What History Says About the Year After a Down Year. (Hint: It's a Smart Time to Buy)",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-down-28-2026-heres-032002570.html",
+      "publisher": "Motley Fool",
+      "ts": 1798860002.0
+    },
+    {
+      "ticker": "CMG",
+      "title": "Starbucks makes a surprising move beyond coffee in 2027",
+      "link": "https://finance.yahoo.com/small-business/articles/starbucks-makes-surprising-move-beyond-023700582.html",
+      "publisher": "TheStreet",
+      "ts": 1798857420.0
+    },
+    {
+      "ticker": "AXON",
+      "title": "Why Police Keep Buying More From Axon",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/why-police-keep-buying-more-023602084.html",
+      "publisher": "Motley Fool",
+      "ts": 1798857362.0
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Cathie Wood dumped Nvidia stock for $1 billion tech bet in 2026",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-dumped-nvidia-stock-021700842.html",
+      "publisher": "TheStreet",
+      "ts": 1798856220.0
+    },
+    {
+      "ticker": "BA",
+      "title": "Boeing's Stock Fell 27% in 2026 While Its Backlog Hit a Record. 1 of Those Numbers Is Wrong.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/boeings-stock-fell-27-2026-020501928.html",
+      "publisher": "Motley Fool",
+      "ts": 1798855501.0
+    },
+    {
+      "ticker": "SCHW",
+      "title": "Could $5,000 in Avalanche or Solana Become $25,000 by 2030?",
+      "link": "https://finance.yahoo.com/markets/crypto/articles/could-5-000-avalanche-solana-014151026.html",
+      "publisher": "24/7 Wall St.",
+      "ts": 1798854111.0
+    },
+    {
+      "ticker": "COST",
+      "title": "Microsoft, Costco, and Micron Have Gone Decades Without a Stock Split. Here's the One I Think Goes First.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-costco-micron-gone-decades-014101031.html",
+      "publisher": "Motley Fool",
+      "ts": 1798854061.0
+    },
+    {
+      "ticker": "^GSPC",
+      "title": "Should You Sell Your Stocks When the Market Is Shaky? Here's What 100 Years of History Suggest.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/sell-stocks-market-shaky-heres-005002371.html",
+      "publisher": "Motley Fool",
+      "ts": 1798851002.0
+    },
+    {
+      "ticker": "AAPL",
+      "title": "Corning Will “Triple Production” at Harrodsburg and Grow Its Workforce 50%, Says Its CEO",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/corning-triple-production-harrodsburg-grow-001924644.html",
+      "publisher": "TIKR",
+      "ts": 1798849164.0
+    },
+    {
+      "ticker": "ADBE",
+      "title": "NVIDIA Stock And California Tech Shares After The Tax Fight ముగ",
+      "link": "https://finance.yahoo.com/technology/articles/nvidia-stock-california-tech-shares-001231102.html",
+      "publisher": "Simply Wall St.",
+      "ts": 1798848751.0
+    },
+    {
+      "ticker": "COST",
+      "title": "Is Costco a Buy Below $1,100?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/costco-buy-below-1-100-234002207.html",
+      "publisher": "Motley Fool",
+      "ts": 1798846802.0
+    },
+    {
+      "ticker": "HY9H.F",
+      "title": "SK hynix (KOSE:A000660) Stock Sees Modest Fair Value Cut As Analyst Views Diverge",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-kose-a000660-stock-231329923.html",
+      "publisher": "Simply Wall St.",
+      "ts": 1798845209.0
+    },
+    {
+      "ticker": "AMD",
+      "title": "AMD Was an $11 Stock 10 Years Ago. Here’s What a $1,000 Investment Became",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/amd-11-stock-10-years-230749405.html",
+      "publisher": "24/7 Wall St.",
+      "ts": 1798844869.0
+    },
+    {
+      "ticker": "CVX",
+      "title": "If I Were Entering 2027 in My 60s, I’d Anchor It With These 3 Rock-Solid Dividend Stocks.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/were-entering-2027-60s-d-225302075.html",
+      "publisher": "Motley Fool",
+      "ts": 1798843982.0
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "PFF Charges 0.45% and Yields About 6.4%. Global X’s Preferred Stock ETF Charges 0.23% and Yields About 7.3%",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/pff-charges-0-45-yields-223329450.html",
+      "publisher": "24/7 Wall St.",
+      "ts": 1798842809.0
+    },
+    {
+      "ticker": "DE",
+      "title": "These 2 Farm Equipment Giants See Signs of a Recovery but Only One Gave Dividend Investors a Raise",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/2-farm-equipment-giants-see-220743570.html",
+      "publisher": "24/7 Wall St.",
+      "ts": 1798841263.0
+    },
+    {
+      "ticker": "BAC",
+      "title": "Elon Musk’s Grok Predicts Dogecoin’s Price if Bitcoin Hits $100,000",
+      "link": "https://finance.yahoo.com/markets/crypto/articles/elon-musk-grok-predicts-dogecoin-220208127.html",
+      "publisher": "24/7 Wall St.",
+      "ts": 1798840928.0
+    },
+    {
+      "ticker": "^GSPC",
+      "title": "Laugh at the Shoes All You Want. $1,000 in Crocs a Decade Ago Is Now Worth More Than $17,000",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/laugh-shoes-want-1-000-215540221.html",
+      "publisher": "24/7 Wall St.",
+      "ts": 1798840540.0
+    },
     {
       "ticker": "MRNA",
       "title": "Moderna Is “Going to Be the Most Valuable Drug Company in the World,” per Steve Weiss. Eli Lilly Stands in the Way",
       "link": "https://finance.yahoo.com/healthcare/articles/moderna-going-most-valuable-drug-213534866.html",
       "publisher": "TIKR",
       "ts": 1798839334.0
-    },
-    {
-      "ticker": "NVDA",
-      "title": "Prediction: A $1,000 Investment in IonQ Today Will Be Worth This Much by the End of 2027 (In a Best-Case Scenario)",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/prediction-1-000-investment-ionq-213501571.html",
-      "publisher": "Motley Fool",
-      "ts": 1798839301.0
-    },
-    {
-      "ticker": "^GSPC",
-      "title": "You’re About to Pull Out Your W-2s. $1,000 in H&R Block Five Years Ago Has More Than Doubled",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/pull-w-2s-1-000-213345189.html",
-      "publisher": "24/7 Wall St.",
-      "ts": 1798839225.0
-    },
-    {
-      "ticker": "^DJI",
-      "title": "Prediction: The Dow Will More Than Double Its 1,457-Point Gain in 2027. Here's What History and Wall Street Say",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/prediction-dow-more-double-1-212541676.html",
-      "publisher": "Motley Fool",
-      "ts": 1798838741.0
-    },
-    {
-      "ticker": "CDNS",
-      "title": "9 Big Funds Bought Cadence Design Last Quarter, While 5 Sold. Who’s Right?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/9-big-funds-bought-cadence-212100653.html",
-      "publisher": "TIKR",
-      "ts": 1798838460.0
-    },
-    {
-      "ticker": "^GSPC",
-      "title": "Why Critical Metals Stock Rocketed 27% Higher This Week",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/why-critical-metals-stock-rocketed-212002842.html",
-      "publisher": "Motley Fool",
-      "ts": 1798838402.0
-    },
-    {
-      "ticker": "COST",
-      "title": "Costco adds a new offer that's actually bad for members",
-      "link": "https://finance.yahoo.com/small-business/articles/costco-sams-club-add-risky-174700513.html",
-      "publisher": "TheStreet",
-      "ts": 1798837363.0
-    },
-    {
-      "ticker": "AMZN",
-      "title": "1 Reason to Buy Amazon Stock for the New Year",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/1-reason-buy-amazon-stock-205001563.html",
-      "publisher": "Motley Fool",
-      "ts": 1798836601.0
-    },
-    {
-      "ticker": "BAC",
-      "title": "Prediction: Could Bitcoin Reclaim Its $2 Trillion Valuation in 2027?",
-      "link": "https://finance.yahoo.com/markets/crypto/articles/prediction-could-bitcoin-reclaim-2-204114264.html",
-      "publisher": "24/7 Wall St.",
-      "ts": 1798836074.0
-    },
-    {
-      "ticker": "GOOGL",
-      "title": "The Dow Kicked Out Exxon in 2020 and Verizon in 2026. Both Beat Their Replacements",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/dow-kicked-exxon-2020-verizon-203213926.html",
-      "publisher": "24/7 Wall St.",
-      "ts": 1798835533.0
-    },
-    {
-      "ticker": "^GSPC",
-      "title": "History Says This ETF Could Make You a Millionaire. Here's How.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/history-says-etf-could-millionaire-202002951.html",
-      "publisher": "Motley Fool",
-      "ts": 1798834802.0
-    },
-    {
-      "ticker": "HON",
-      "title": "Honeywell International (HON) Dropped, What Is Behind The Latest Shift?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/honeywell-international-hon-dropped-behind-200743476.html",
-      "publisher": "Simply Wall St.",
-      "ts": 1798834063.0
-    },
-    {
-      "ticker": "META",
-      "title": "What Could Meta Platforms (META) Discovery In California Scam Ad Lawsuit Reveal?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/could-meta-platforms-meta-discovery-200701647.html",
-      "publisher": "Simply Wall St.",
-      "ts": 1798834021.0
-    },
-    {
-      "ticker": "GOOGL",
-      "title": "Gemini Predicts Where Solana Could Be by the End of January",
-      "link": "https://finance.yahoo.com/markets/crypto/articles/gemini-predicts-where-solana-could-194616044.html",
-      "publisher": "24/7 Wall St.",
-      "ts": 1798832776.0
-    },
-    {
-      "ticker": "AMGN",
-      "title": "The Dow’s 10 Highest Yielders Beat the Magnificent Seven by 18 Points",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/dow-10-highest-yielders-beat-193254247.html",
-      "publisher": "24/7 Wall St.",
-      "ts": 1798831974.0
-    },
-    {
-      "ticker": "GOOGL",
-      "title": "The Worst-Performing \"Magnificent Seven\" Stock of 2026 Could Be the List's Best in  2027",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/worst-performing-magnificent-seven-stock-191501465.html",
-      "publisher": "Motley Fool",
-      "ts": 1798830901.0
-    },
-    {
-      "ticker": "MO",
-      "title": "Retire on Dividends Alone: The Super-High-Yield Stocks Boomers Never Sell",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/retire-dividends-alone-super-high-190929793.html",
-      "publisher": "24/7 Wall St.",
-      "ts": 1798830569.0
-    },
-    {
-      "ticker": "HON",
-      "title": "Honeywell (HON) Stock Still Looks Above Fair Value On Cash Flow",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/honeywell-hon-stock-still-looks-190628581.html",
-      "publisher": "Simply Wall St.",
-      "ts": 1798830388.0
-    },
-    {
-      "ticker": "NVDA",
-      "title": "How to Invest in Rare Earths in 2027: 3 Stocks to Know",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/invest-rare-earths-2027-3-190501118.html",
-      "publisher": "Motley Fool",
-      "ts": 1798830301.0
-    },
-    {
-      "ticker": "NVDA",
-      "title": "Uranium Fell From $136 a Pound to $18 After Its Last Boom. Here's What Happened to Cameco Shareholders.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/uranium-fell-136-pound-18-190501859.html",
-      "publisher": "Motley Fool",
-      "ts": 1798830301.0
     }
   ]
 }
